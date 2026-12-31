@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Prosper or Perish farm test</title><style>
+:root{--bg:#f6f6f4;--card:#fcfcfb;--ink:#1d1d1b;--muted:#6b6b67;--line:#e2e2de}
+@media (prefers-color-scheme: dark){:root{--bg:#121418;--card:#1a1d22;--ink:#eceef0;--muted:#a0a6b0;--line:#2c3038}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif} main{max-width:1100px;margin:0 auto;padding:28px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none}
+.card img{display:block;width:100%;background:#12161c} .card div{padding:10px 14px} .card span{color:var(--muted);font-size:13px}
+</style></head><body><main><h1>Prosper or Perish farm test</h1>
+<p>Pull request 11: on farm land only the land's own basic farm. One full headless game per version, no noise twins, so differences can be luck. Both games were played before 635e1a605 and 8178652f1, which change crop events and the farm unlock.</p>
+<div class=grid>
+<a class=card href='PR11/'><img src='PR11/maps/political.png' alt=''><div><b>PR 11 (52b787b9c, on 0.11 at 59bde361e)</b><br><span>1338–1836 · 101 saves</span></div></a>
+<a class=card href='../A/'><img src='../A/maps/political.png' alt=''><div><b>For comparison: plain 0.11 (d788e88a5)</b><br><span>1338–1836 · 101 saves</span></div></a>
+</div>
+<p>59bde361e differs from d788e88a5 only in comments and one method name.</p>
+<p><a href='numbers.json' style='color:inherit'>numbers.json</a>: both games in numbers, for every save: expected and measured (99 of 124 met), world and areas, crops, prices, the food balance of 1342, and the fruit and empty store tables, those two with three older games beside them.</p>
+<p><a href='../farm-land/start_farms_pr11.csv' style='color:inherit'>start_farms_pr11.csv</a>: start farms of every location, plain 0.11 and PR 11.</p></main></body></html>

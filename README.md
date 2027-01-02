@@ -24,3 +24,5 @@ Reports of full automatic games of [Prosper or Perish](https://github.com/JanB19
 - [`farm-test/`](https://vandalusi.github.io/prosper-or-perish-test-runs/farm-test/): front page of the farm test
 - [`farm-test/numbers.json`](https://vandalusi.github.io/prosper-or-perish-test-runs/farm-test/numbers.json): PR11 and A in numbers, for every save
 - [`farm-land/start_farms_pr11.csv`](https://vandalusi.github.io/prosper-or-perish-test-runs/farm-land/start_farms_pr11.csv): start farms per location, plain 0.11 (8178652f1) and pull request 11 (da2f93d5d)
+
+[World Builder pictures](https://github.com/Vandalusi/prosper-or-perish-test-runs/tree/main/world-builder-pr1-river-tiles): river tiles in game before and after [World Builder pull request 1](https://github.com/JanB1989/EU5WorldBuilder/pull/1)
